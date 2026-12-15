@@ -1,0 +1,6 @@
+url: https://github.com/F7kyyy/dsh-islandsui-modelselector
+name: F7kyyy/dsh-islandsui-modelselector
+category: ui
+description:
+  en: Replaces the DSH composer model selector with a searchable model list, quick models, a gradient reasoning-effort slider and an agent-team switch.
+  zh: 用可搜索的模型列表、快速模型、渐变推理等级滑条和智能体团队协作开关替换 DSH 输入框的模型选择器。
